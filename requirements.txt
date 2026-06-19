@@ -1,0 +1,7 @@
+pandas
+numpy
+mysql-connector-python
+faker
+pytest
+apache-airflow-providers-mysql
+pymysql
